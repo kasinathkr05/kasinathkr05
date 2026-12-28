@@ -11,7 +11,6 @@ Making things since 2019 · SJCET Palai
 <a href="https://kasinathkr.in"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-dark.svg"><img src="./assets/link-portfolio-light.svg" alt="Portfolio: kasinathkr.in"></picture></a>
 <a href="https://www.linkedin.com/in/kasinath-k-r-6715b7302/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg"><img src="./assets/link-linkedin-light.svg" alt="LinkedIn"></picture></a>
 <a href="https://www.instagram.com/yng.kasiii/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-instagram-dark.svg"><img src="./assets/link-instagram-light.svg" alt="Instagram"></picture></a>
-<a href="https://www.youtube.com/@poochandi_mon_trapped"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-youtube-dark.svg"><img src="./assets/link-youtube-light.svg" alt="YouTube"></picture></a>
 
 </div>
 
@@ -24,6 +23,16 @@ Making things since 2019 · SJCET Palai
 An iPhone app I made because I wanted my money in one place and off the internet. It locks with Face ID, picks the category by itself, adds payments from bank SMS and turns saving into a challenge you tick off box by box. No account, no server, no ads.
 
 **[See the code and how it works](https://github.com/kasinathkr05/Kaash)**
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-olive-dark.svg"><img src="./assets/title-olive-light.svg" alt="Olive" width="100%"></picture>
+
+<a href="https://kasinathkr.in/olive.html"><img src="./assets/olive.svg" alt="Olive, a bakery app concept for iPhone and iPad" width="100%"></a>
+
+My UI/UX concept for Olive Foods Co., a bakery in Niranam, Kerala. Turn the dial on the home screen, and the food, the light and the words follow the oven. It covers the whole flow for homes, shops, the kitchen and the rider. A design concept, not a launched app.
+
+**[Open the full project](https://kasinathkr.in/olive.html)**
 
 <br>
 

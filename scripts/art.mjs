@@ -37,7 +37,7 @@ each((name, t) => {
 
 // Section titles
 each((name, t) => {
-  for (const [file, title] of [['kaash', 'Kaash'], ['live-sites', 'Live sites'], ['more-code', 'More code'], ['tools', 'What I build with'], ['streak', 'The streak']]) {
+  for (const [file, title] of [['kaash', 'Kaash'], ['olive', 'Olive'], ['live-sites', 'Live sites'], ['more-code', 'More code'], ['tools', 'What I build with'], ['streak', 'The streak']]) {
     const o = { size: 60, track: -0.03 };
     const w = widthOf(title.toUpperCase(), o);
     save(`title-${file}-${name}`, svg(1000, 64, title, `${text(title.toUpperCase(), 0, 50, { ...o, fill: t.ink })}<rect x="${w + 24}" y="29" width="${1000 - w - 24}" height="3" rx="1.5" fill="${t.line}"/><rect class="s" x="${w + 24}" y="29" width="70" height="3" rx="1.5" fill="${t.accent}"/>`,
@@ -66,6 +66,19 @@ ${phone('home-dark', 466, 62, 214, 0)}${phone('monthly-light', 750, 62, 214, 2)}
     `.p{animation:p 1s ${ease} backwards}@keyframes p{from{transform:translateY(440px)}}`));
 }
 
+// Olive (the same card in both themes)
+{
+  const W = 1000, H = 470;
+  const screens = [['home', 398, 96], ['itemv', 596, 40], ['lock', 794, 96]];
+  const phones = screens.map(([file, x, y], i) => `<g class="p" style="animation-delay:${i * 0.12}s"><rect x="${x - 5}" y="${y - 5}" width="190" height="400" rx="30" fill="#0d0d0d" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"/><clipPath id="o${i}"><rect x="${x}" y="${y}" width="180" height="390" rx="25"/></clipPath><image clip-path="url(#o${i})" x="${x}" y="${y}" width="180" height="390" href="${picture(`olive-${file}`)}"/></g>`).join('');
+  const lines = [['A bakery app that', 238], ['follows the oven', 274]].map(([value, y]) => text(value, 44, y, { font: 'bold', size: 31, fill: '#fff' })).join('');
+  save('olive', svg(W, H, 'Olive, a bakery app concept for iPhone and iPad',
+    `<defs><radialGradient id="g" cx=".72" cy=".35" r=".95"><stop stop-color="#b3541e"/><stop offset=".55" stop-color="#5e210c"/><stop offset="1" stop-color="#1f0a05"/></radialGradient><clipPath id="c"><rect width="${W}" height="${H}" rx="26"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="${W}" height="${H}" fill="url(#g)"/><image x="40" y="78" width="318" height="100" href="${picture('olive-logo')}"/>${lines}
+${text('App concept', 44, 344, { font: 'body', size: 25, fill: '#f3d9c6' })}${text('21 screens, iPhone and iPad', 44, 380, { font: 'body', size: 25, fill: '#f3d9c6' })}${phones}</g>`,
+    `.p{animation:p 1s ${ease} backwards}@keyframes p{from{transform:translateY(440px)}}`));
+}
+
 // Live sites
 for (const [file, title, kind] of [['beegum-shahijas', 'Beegum Shahijas', 'Online food store'], ['ilmora-islamic', 'Ilmora Islamic', 'Online school'], ['croche-mama', 'Croche Mama', 'Crochet shop and classes']]) {
   each((name, t) => save(`site-${file}-${name}`, svg(640, 560, `${title}: ${kind}`,
@@ -76,7 +89,7 @@ ${text(title, 28, 498, { size: 50, fill: t.ink, track: -0.02 })}${text(kind, 29,
 
 // Link buttons
 each((name, t) => {
-  for (const [file, label, main] of [['portfolio', 'kasinathkr.in', true], ['linkedin', 'LinkedIn'], ['instagram', 'Instagram'], ['youtube', 'YouTube']]) {
+  for (const [file, label, main] of [['portfolio', 'kasinathkr.in', true], ['linkedin', 'LinkedIn'], ['instagram', 'Instagram']]) {
     const o = { size: 30, track: -0.01 };
     const w = Math.round(widthOf(label, o) + 56);
     save(`link-${file}-${name}`, svg(w, 60, label, `<rect x="1" y="1" width="${w - 2}" height="58" rx="29" fill="${main ? '#eb5939' : t.panel}" stroke="${main ? '#eb5939' : t.line}" stroke-width="2"/>${text(label, w / 2, 40, { ...o, anchor: 'middle', fill: main ? '#0d0d0d' : t.ink })}`));
